@@ -1,0 +1,6780 @@
+{
+  "name": "open-exercise-muscles",
+  "version": "1.0.0",
+  "license": "CC BY-SA 4.0 (Artwork derived from Everkinetic); MIT (Code & Viewer)",
+  "disclaimer": "Exercise illustrations and muscle highlights are for visual reference only.",
+  "count": 288,
+  "exercises": [
+    {
+      "id": "ek_0042",
+      "name_zh": "平板杠铃卧推",
+      "name_en": "Bench Press: Barbell",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0042_1.png",
+        "peak": "images/dual/ek_0042_2.png"
+      }
+    },
+    {
+      "id": "ek_0043",
+      "name_zh": "上斜杠铃卧推",
+      "name_en": "Bench Press: Barbell (Incline)",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0043_1.png",
+        "peak": "images/dual/ek_0043_2.png"
+      }
+    },
+    {
+      "id": "ek_0044",
+      "name_zh": "弹力带上斜卧推",
+      "name_en": "Bench Press: Bands (Incline)",
+      "body_part": "胸部",
+      "equipment": "弹力带",
+      "target_muscles_zh": "胸大肌 · 肱二头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0044_1.png",
+        "peak": "images/dual/ek_0044_2.png"
+      }
+    },
+    {
+      "id": "ek_0045",
+      "name_zh": "杠铃屈臂仰卧上拉",
+      "name_en": "Bent Arm Pullover",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 背阔肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "lats",
+        "delts",
+        "triceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0045_1.png",
+        "peak": "images/dual/ek_0045_2.png"
+      }
+    },
+    {
+      "id": "ek_0046",
+      "name_zh": "哑铃屈臂仰卧上拉",
+      "name_en": "Dumbbell Bent Arm Pullover",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "triceps",
+        "lats"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0046_1.png",
+        "peak": "images/dual/ek_0046_2.png"
+      }
+    },
+    {
+      "id": "ek_0047",
+      "name_zh": "蝴蝶机坐姿夹胸",
+      "name_en": "Butterfly Machine",
+      "body_part": "胸部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "胸大肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0047_1.png",
+        "peak": "images/dual/ek_0047_2.png"
+      }
+    },
+    {
+      "id": "ek_0048",
+      "name_zh": "龙门架绳索夹胸",
+      "name_en": "Cable Crossover",
+      "body_part": "胸部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "胸大肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0048_1.png",
+        "peak": "images/dual/ek_0048_2.png"
+      }
+    },
+    {
+      "id": "ek_0049",
+      "name_zh": "窄握平板杠铃卧推",
+      "name_en": "Bench Press: Barbell (Close Grip)",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0049_1.png",
+        "peak": "images/dual/ek_0049_2.png"
+      }
+    },
+    {
+      "id": "ek_0050",
+      "name_zh": "弹力带夹胸",
+      "name_en": "Crossover with Bands",
+      "body_part": "胸部",
+      "equipment": "弹力带",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "biceps"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0050_1.png",
+        "peak": "images/dual/ek_0050_2.png"
+      }
+    },
+    {
+      "id": "ek_0051",
+      "name_zh": "下斜杠铃卧推",
+      "name_en": "Bench Press: Barbell (Decline)",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0051_1.png",
+        "peak": "images/dual/ek_0051_2.png"
+      }
+    },
+    {
+      "id": "ek_0052",
+      "name_zh": "下斜哑铃卧推",
+      "name_en": "Bench Press: Dumbbell (Decline)",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0052_1.png",
+        "peak": "images/dual/ek_0052_2.png"
+      }
+    },
+    {
+      "id": "ek_0053",
+      "name_zh": "下斜哑铃飞鸟",
+      "name_en": "Decline Dumbbell Fly's",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0053_1.png",
+        "peak": "images/dual/ek_0053_2.png"
+      }
+    },
+    {
+      "id": "ek_0054",
+      "name_zh": "双杠挺身臂屈伸(练胸)",
+      "name_en": "Chest Dips",
+      "body_part": "胸部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0054_1.png",
+        "peak": "images/dual/ek_0054_2.png"
+      }
+    },
+    {
+      "id": "ek_0055",
+      "name_zh": "平板哑铃卧推",
+      "name_en": "Bench Press: Dumbbell",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0055_1.png",
+        "peak": "images/dual/ek_0055_2.png"
+      }
+    },
+    {
+      "id": "ek_0056",
+      "name_zh": "平板哑铃飞鸟",
+      "name_en": "Dumbbell Flys",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "triceps"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0056_1.png",
+        "peak": "images/dual/ek_0056_2.png"
+      }
+    },
+    {
+      "id": "ek_0057",
+      "name_zh": "平板绳索夹胸飞鸟",
+      "name_en": "Flat Bench Cable Flys",
+      "body_part": "胸部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "胸大肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0057_1.png",
+        "peak": "images/dual/ek_0057_2.png"
+      }
+    },
+    {
+      "id": "ek_0058",
+      "name_zh": "杠铃前平举接仰卧上拉",
+      "name_en": "Barbell Front Raise and Pullover",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0058_1.png",
+        "peak": "images/dual/ek_0058_2.png"
+      }
+    },
+    {
+      "id": "ek_0059",
+      "name_zh": "上斜对握哑铃卧推",
+      "name_en": "Bench Press: Dumbbell (Incline, Hammer Grip)",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0059_1.png",
+        "peak": "images/dual/ek_0059_2.png"
+      }
+    },
+    {
+      "id": "ek_0060",
+      "name_zh": "上斜绳索夹胸飞鸟",
+      "name_en": "Incline Cable Fly's",
+      "body_part": "胸部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "胸大肌 · 肱二头肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "triceps"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0060_1.png",
+        "peak": "images/dual/ek_0060_2.png"
+      }
+    },
+    {
+      "id": "ek_0061",
+      "name_zh": "上斜哑铃卧推",
+      "name_en": "Bench Press: Dumbbell (Incline)",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0061_1.png",
+        "peak": "images/dual/ek_0061_2.png"
+      }
+    },
+    {
+      "id": "ek_0062",
+      "name_zh": "上斜哑铃飞鸟",
+      "name_en": "Incline Dumbbell Fly's",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0062_1.png",
+        "peak": "images/dual/ek_0062_2.png"
+      }
+    },
+    {
+      "id": "ek_0063",
+      "name_zh": "上斜旋腕哑铃飞鸟",
+      "name_en": "Incline Fly's with a Twist",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0063_1.png",
+        "peak": "images/dual/ek_0063_2.png"
+      }
+    },
+    {
+      "id": "ek_0064",
+      "name_zh": "下斜宽握杠铃仰卧上拉",
+      "name_en": "Wide Grip Decline Barbell Pullover",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0064_1.png",
+        "peak": "images/dual/ek_0064_2.png"
+      }
+    },
+    {
+      "id": "ek_0066",
+      "name_zh": "器械坐姿推胸",
+      "name_en": "Bench Press: Machine",
+      "body_part": "胸部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0066_1.png",
+        "peak": "images/dual/ek_0066_2.png"
+      }
+    },
+    {
+      "id": "ek_0067",
+      "name_zh": "杠铃颈部卧推(断头台卧推)",
+      "name_en": "Barbell Neck Press",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱二头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0067_1.png",
+        "peak": "images/dual/ek_0067_2.png"
+      }
+    },
+    {
+      "id": "ek_0068",
+      "name_zh": "单臂平板哑铃卧推",
+      "name_en": "Bench Press: Dumbbell (One Arm)",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0068_1.png",
+        "peak": "images/dual/ek_0068_2.png"
+      }
+    },
+    {
+      "id": "ek_0069",
+      "name_zh": "波速球俯卧撑",
+      "name_en": "Push Up: Bosu Ball",
+      "body_part": "胸部",
+      "equipment": "健身球",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0069_1.png",
+        "peak": "images/dual/ek_0069_2.png"
+      }
+    },
+    {
+      "id": "ek_0070",
+      "name_zh": "单臂杠铃地板卧推",
+      "name_en": "One Arm Barbell Floor Press",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0070_1.png",
+        "peak": "images/dual/ek_0070_2.png"
+      }
+    },
+    {
+      "id": "ek_0071",
+      "name_zh": "单臂平板哑铃飞鸟",
+      "name_en": "One Arm Flat Bench Fly’s",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0071_1.png",
+        "peak": "images/dual/ek_0071_2.png"
+      }
+    },
+    {
+      "id": "ek_0072",
+      "name_zh": "波速球偏重单侧俯卧撑",
+      "name_en": "One Armed Biased Push Up",
+      "body_part": "胸部",
+      "equipment": "健身球",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0072_1.png",
+        "peak": "images/dual/ek_0072_2.png"
+      }
+    },
+    {
+      "id": "ek_0073",
+      "name_zh": "宽窄距交替俯卧撑",
+      "name_en": "Push Up: Close and Wide Hand",
+      "body_part": "胸部",
+      "equipment": "自重",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0073_1.png",
+        "peak": "images/dual/ek_0073_2.png"
+      }
+    },
+    {
+      "id": "ek_0075",
+      "name_zh": "垫脚下斜俯卧撑",
+      "name_en": "Push Up: Bench (Feet Elevated)",
+      "body_part": "胸部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest",
+        "delts"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0075_1.png",
+        "peak": "images/dual/ek_0075_2.png"
+      }
+    },
+    {
+      "id": "ek_0076",
+      "name_zh": "瑞士球垫脚俯卧撑",
+      "name_en": "Push Up: Exercise ball",
+      "body_part": "胸部",
+      "equipment": "健身球",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0076_1.png",
+        "peak": "images/dual/ek_0076_2.png"
+      }
+    },
+    {
+      "id": "ek_0077",
+      "name_zh": "标准自重俯卧撑",
+      "name_en": "Push Up: Body Weight",
+      "body_part": "胸部",
+      "equipment": "自重",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0077_1.png",
+        "peak": "images/dual/ek_0077_2.png"
+      }
+    },
+    {
+      "id": "ek_0078",
+      "name_zh": "史密斯机平板卧推",
+      "name_en": "Bench Press: Smith Machine",
+      "body_part": "胸部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0078_1.png",
+        "peak": "images/dual/ek_0078_2.png"
+      }
+    },
+    {
+      "id": "ek_0079",
+      "name_zh": "直臂哑铃仰卧上拉",
+      "name_en": "Straight Arm Dumbbell Pullover",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 背阔肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "lats",
+        "delts"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0079_1.png",
+        "peak": "images/dual/ek_0079_2.png"
+      }
+    },
+    {
+      "id": "ek_0080",
+      "name_zh": "上斜哑铃推胸(掌心相对)",
+      "name_en": "Incline Dumbbell Press",
+      "body_part": "胸部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0080_1.png",
+        "peak": "images/dual/ek_0080_2.png"
+      }
+    },
+    {
+      "id": "ek_0081",
+      "name_zh": "史密斯机上斜卧推",
+      "name_en": "Bench Press: Smith Machine (Incline)",
+      "body_part": "胸部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0081_1.png",
+        "peak": "images/dual/ek_0081_2.png"
+      }
+    },
+    {
+      "id": "ek_0082",
+      "name_zh": "宽握平板杠铃卧推",
+      "name_en": "Bench Press: Barbell (Wide Grip)",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0082_1.png",
+        "peak": "images/dual/ek_0082_2.png"
+      }
+    },
+    {
+      "id": "ek_0083",
+      "name_zh": "宽握下斜杠铃卧推",
+      "name_en": "Bench Press: Barbell (Decline, Wide Grip)",
+      "body_part": "胸部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0083_1.png",
+        "peak": "images/dual/ek_0083_2.png"
+      }
+    },
+    {
+      "id": "ek_0084",
+      "name_zh": "器械上斜推胸",
+      "name_en": "Incline Chest Press",
+      "body_part": "胸部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "胸大肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0084_1.png",
+        "peak": "images/dual/ek_0084_2.png"
+      }
+    },
+    {
+      "id": "ek_0085",
+      "name_zh": "器械下斜推胸",
+      "name_en": "Decline Chest Press",
+      "body_part": "胸部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "胸大肌 · 三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0085_1.png",
+        "peak": "images/dual/ek_0085_2.png"
+      }
+    },
+    {
+      "id": "ek_0025",
+      "name_zh": "坐姿绳索划船",
+      "name_en": "Seated Cable Rows",
+      "body_part": "背部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "背阔肌 · 肱二头肌 · 竖脊肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "lower_back"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0025_1.png",
+        "peak": "images/dual/ek_0025_2.png"
+      }
+    },
+    {
+      "id": "ek_0026",
+      "name_zh": "反握俯身杠铃划船",
+      "name_en": "Reverse Grips Bent Over Barbell Rows",
+      "body_part": "背部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "背阔肌 · 肱二头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0026_1.png",
+        "peak": "images/dual/ek_0026_2.png"
+      }
+    },
+    {
+      "id": "ek_0029",
+      "name_zh": "T杠俯身划船",
+      "name_en": "T-Bar Rows",
+      "body_part": "背部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "背阔肌 · 肱二头肌 · 三角肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0029_1.png",
+        "peak": "images/dual/ek_0029_2.png"
+      }
+    },
+    {
+      "id": "ek_0086",
+      "name_zh": "澳式仰卧引体划船",
+      "name_en": "Body Row",
+      "body_part": "背部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "胸大肌 · 斜方肌",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "traps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0086_1.png",
+        "peak": "images/dual/ek_0086_2.png"
+      }
+    },
+    {
+      "id": "ek_0087",
+      "name_zh": "标准宽握引体向上",
+      "name_en": "Pull Ups",
+      "body_part": "背部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "背阔肌 · 肱二头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0087_1.png",
+        "peak": "images/dual/ek_0087_2.png"
+      }
+    },
+    {
+      "id": "ek_0088",
+      "name_zh": "吉隆达触胸引体向上",
+      "name_en": "Gironda Sternum Chins",
+      "body_part": "背部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "背阔肌 · 肱二头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0088_1.png",
+        "peak": "images/dual/ek_0088_2.png"
+      }
+    },
+    {
+      "id": "ek_0089",
+      "name_zh": "反握引体向上",
+      "name_en": "Chin Ups",
+      "body_part": "背部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "背阔肌 · 肱二头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0089_1.png",
+        "peak": "images/dual/ek_0089_2.png"
+      }
+    },
+    {
+      "id": "ek_0091",
+      "name_zh": "超宽握引体向上",
+      "name_en": "Wide Grip Chin Up",
+      "body_part": "背部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "斜方肌 · 肱二头肌",
+      "primary_muscles": [
+        "traps"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0091_1.png",
+        "peak": "images/dual/ek_0091_2.png"
+      }
+    },
+    {
+      "id": "ek_0092",
+      "name_zh": "站姿直臂绳索下压",
+      "name_en": "Straight Arm Push Down",
+      "body_part": "背部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "背阔肌 · 肱三头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "做好「龙门架/绳索」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0092_1.png",
+        "peak": "images/dual/ek_0092_2.png"
+      }
+    },
+    {
+      "id": "ek_0093",
+      "name_zh": "反握高位下拉",
+      "name_en": "Pull Down: Underhand",
+      "body_part": "背部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "背阔肌 · 肱二头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0093_1.png",
+        "peak": "images/dual/ek_0093_2.png"
+      }
+    },
+    {
+      "id": "ek_0094",
+      "name_zh": "弹力带直立划船",
+      "name_en": "Upright Band Rows",
+      "body_part": "背部",
+      "equipment": "弹力带",
+      "target_muscles_zh": "背阔肌 · 肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "delts"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0094_1.png",
+        "peak": "images/dual/ek_0094_2.png"
+      }
+    },
+    {
+      "id": "ek_0096",
+      "name_zh": "V把窄距高位下拉",
+      "name_en": "Pull Down: V Bar ",
+      "body_part": "背部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "背阔肌 · 肱二头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0096_1.png",
+        "peak": "images/dual/ek_0096_2.png"
+      }
+    },
+    {
+      "id": "ek_0097",
+      "name_zh": "宽握高位下拉",
+      "name_en": "Pull Down: Wide Bar (Wide Grip)",
+      "body_part": "背部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "背阔肌 · 肱二头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0097_1.png",
+        "peak": "images/dual/ek_0097_2.png"
+      }
+    },
+    {
+      "id": "ek_0098",
+      "name_zh": "瑞士球哑铃仰卧上拉",
+      "name_en": "Pullover On Stability Ball With Weight",
+      "body_part": "背部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 斜方肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "traps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0098_1.png",
+        "peak": "images/dual/ek_0098_2.png"
+      }
+    },
+    {
+      "id": "ek_0099",
+      "name_zh": "传统杠铃硬拉",
+      "name_en": "Dead Lifts: Barbell",
+      "body_part": "背部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "竖脊肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "lower_back"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "以髋关节铰链为核心主导动作，全程保持背部平直不弓腰。",
+        "重心贴近身体中轴线，离心阶段感受臀部与腘绳肌充分拉长。",
+        "顶峰夹紧臀大肌完成伸髋，避免用下背部过度后仰代偿。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0099_1.png",
+        "peak": "images/dual/ek_0099_2.png"
+      }
+    },
+    {
+      "id": "ek_0100",
+      "name_zh": "史密斯机硬拉",
+      "name_en": "Dead Lifts: Smith Machine",
+      "body_part": "背部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "竖脊肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "lower_back"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0100_1.png",
+        "peak": "images/dual/ek_0100_2.png"
+      }
+    },
+    {
+      "id": "ek_0101",
+      "name_zh": "杠铃早安式体前屈",
+      "name_en": "Good Mornings: Barbell",
+      "body_part": "背部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "竖脊肌 · 腘绳肌",
+      "primary_muscles": [
+        "lower_back"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "以髋关节铰链为核心主导动作，全程保持背部平直不弓腰。",
+        "重心贴近身体中轴线，离心阶段感受臀部与腘绳肌充分拉长。",
+        "顶峰夹紧臀大肌完成伸髋，避免用下背部过度后仰代偿。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0101_1.png",
+        "peak": "images/dual/ek_0101_2.png"
+      }
+    },
+    {
+      "id": "ek_0102",
+      "name_zh": "史密斯机早安式体前屈",
+      "name_en": "Good Mornings: Smith Machine",
+      "body_part": "背部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "竖脊肌 · 腘绳肌",
+      "primary_muscles": [
+        "lower_back"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0102_1.png",
+        "peak": "images/dual/ek_0102_2.png"
+      }
+    },
+    {
+      "id": "ek_0103",
+      "name_zh": "罗马椅山羊挺身",
+      "name_en": "Hyperextensions",
+      "body_part": "背部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "竖脊肌 · 腘绳肌",
+      "primary_muscles": [
+        "lower_back"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "以髋关节铰链为核心主导动作，全程保持背部平直不弓腰。",
+        "重心贴近身体中轴线，离心阶段感受臀部与腘绳肌充分拉长。",
+        "顶峰夹紧臀大肌完成伸髋，避免用下背部过度后仰代偿。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0103_1.png",
+        "peak": "images/dual/ek_0103_2.png"
+      }
+    },
+    {
+      "id": "ek_0104",
+      "name_zh": "瑞士球背部伸展",
+      "name_en": "Back Extension on Stability Ball",
+      "body_part": "背部",
+      "equipment": "健身球",
+      "target_muscles_zh": "竖脊肌 · 腘绳肌",
+      "primary_muscles": [
+        "lower_back"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0104_1.png",
+        "peak": "images/dual/ek_0104_2.png"
+      }
+    },
+    {
+      "id": "ek_0105",
+      "name_zh": "俯卧超人挺身",
+      "name_en": "Supermans",
+      "body_part": "背部",
+      "equipment": "自重",
+      "target_muscles_zh": "竖脊肌",
+      "primary_muscles": [
+        "lower_back"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "做好「自重」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0105_1.png",
+        "peak": "images/dual/ek_0105_2.png"
+      }
+    },
+    {
+      "id": "ek_0107",
+      "name_zh": "哑铃硬拉",
+      "name_en": "Dead Lifts: Dumbbell",
+      "body_part": "背部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "竖脊肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "lower_back"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "以髋关节铰链为核心主导动作，全程保持背部平直不弓腰。",
+        "重心贴近身体中轴线，离心阶段感受臀部与腘绳肌充分拉长。",
+        "顶峰夹紧臀大肌完成伸髋，避免用下背部过度后仰代偿。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0107_1.png",
+        "peak": "images/dual/ek_0107_2.png"
+      }
+    },
+    {
+      "id": "ek_0298",
+      "name_zh": "俯身杠铃划船",
+      "name_en": "Bent Over Row with Barbell",
+      "body_part": "背部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "背阔肌 · 肱二头肌",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0298_1.png",
+        "peak": "images/dual/ek_0298_2.png"
+      }
+    },
+    {
+      "id": "ek_0109",
+      "name_zh": "仰卧自重臀桥",
+      "name_en": "Bridging",
+      "body_part": "腿部",
+      "equipment": "自重",
+      "target_muscles_zh": "臀大肌",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "以髋关节铰链为核心主导动作，全程保持背部平直不弓腰。",
+        "重心贴近身体中轴线，离心阶段感受臀部与腘绳肌充分拉长。",
+        "顶峰夹紧臀大肌完成伸髋，避免用下背部过度后仰代偿。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0109_1.png",
+        "peak": "images/dual/ek_0109_2.png"
+      }
+    },
+    {
+      "id": "ek_0111",
+      "name_zh": "俯卧单腿后抬腿",
+      "name_en": "Body Leg Lifts",
+      "body_part": "腿部",
+      "equipment": "自重",
+      "target_muscles_zh": "臀大肌 · 腘绳肌",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "做好「自重」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0111_1.png",
+        "peak": "images/dual/ek_0111_2.png"
+      }
+    },
+    {
+      "id": "ek_0112",
+      "name_zh": "龙门架单腿后踢",
+      "name_en": "One Legged Cable Kickback",
+      "body_part": "腿部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "臀大肌 · 腘绳肌",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0112_1.png",
+        "peak": "images/dual/ek_0112_2.png"
+      }
+    },
+    {
+      "id": "ek_0114",
+      "name_zh": "杠铃箭步蹲",
+      "name_en": "Lunges: Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "腘绳肌 · 臀大肌 · 股四头肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "quads",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0114_1.png",
+        "peak": "images/dual/ek_0114_2.png"
+      }
+    },
+    {
+      "id": "ek_0115",
+      "name_zh": "哑铃箭步蹲",
+      "name_en": "Lunges: Dumbbell",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "腘绳肌 · 臀大肌 · 股四头肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "quads",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0115_1.png",
+        "peak": "images/dual/ek_0115_2.png"
+      }
+    },
+    {
+      "id": "ek_0117",
+      "name_zh": "俯卧器械腿弯举",
+      "name_en": "Lying Leg Curl Machine",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "腘绳肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0117_1.png",
+        "peak": "images/dual/ek_0117_2.png"
+      }
+    },
+    {
+      "id": "ek_0118",
+      "name_zh": "罗马尼亚杠铃硬拉",
+      "name_en": "Romanian Dead Lift",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "腘绳肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "quads",
+        "glutes"
+      ],
+      "cues_zh": [
+        "以髋关节铰链为核心主导动作，全程保持背部平直不弓腰。",
+        "重心贴近身体中轴线，离心阶段感受臀部与腘绳肌充分拉长。",
+        "顶峰夹紧臀大肌完成伸髋，避免用下背部过度后仰代偿。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0118_1.png",
+        "peak": "images/dual/ek_0118_2.png"
+      }
+    },
+    {
+      "id": "ek_0119",
+      "name_zh": "坐姿器械腿弯举",
+      "name_en": "Seated Leg Curl",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "腘绳肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0119_1.png",
+        "peak": "images/dual/ek_0119_2.png"
+      }
+    },
+    {
+      "id": "ek_0120",
+      "name_zh": "站姿器械单腿弯举",
+      "name_en": "Standing Leg Curls",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "腘绳肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0120_1.png",
+        "peak": "images/dual/ek_0120_2.png"
+      }
+    },
+    {
+      "id": "ek_0121",
+      "name_zh": "哑铃行进箭步蹲",
+      "name_en": "Lunges: Dumbbell (Walking)",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "腘绳肌 · 股四头肌 · 臀大肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "quads",
+        "glutes",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0121_1.png",
+        "peak": "images/dual/ek_0121_2.png"
+      }
+    },
+    {
+      "id": "ek_0122",
+      "name_zh": "杠铃颈后深蹲",
+      "name_en": "Barbell Squat",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腘绳肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0122_1.png",
+        "peak": "images/dual/ek_0122_2.png"
+      }
+    },
+    {
+      "id": "ek_0123",
+      "name_zh": "器械哈克深蹲",
+      "name_en": "Hack Squat: Machine",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "股四头肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0123_1.png",
+        "peak": "images/dual/ek_0123_2.png"
+      }
+    },
+    {
+      "id": "ek_0124",
+      "name_zh": "史密斯机深蹲",
+      "name_en": "Squats: Smith Machine",
+      "body_part": "腿部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0124_1.png",
+        "peak": "images/dual/ek_0124_2.png"
+      }
+    },
+    {
+      "id": "ek_0125",
+      "name_zh": "杠铃后置哈克深蹲",
+      "name_en": "Hack Squat: Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腘绳肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0125_1.png",
+        "peak": "images/dual/ek_0125_2.png"
+      }
+    },
+    {
+      "id": "ek_0126",
+      "name_zh": "史密斯机哈克深蹲",
+      "name_en": "Smith Machine Hack Squat",
+      "body_part": "腿部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "股四头肌 · 腘绳肌 · 臀大肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0126_1.png",
+        "peak": "images/dual/ek_0126_2.png"
+      }
+    },
+    {
+      "id": "ek_0127",
+      "name_zh": "倒蹬机腿举",
+      "name_en": "Leg Press",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0127_1.png",
+        "peak": "images/dual/ek_0127_2.png"
+      }
+    },
+    {
+      "id": "ek_0128",
+      "name_zh": "杠铃后撤箭步蹲",
+      "name_en": "Lunges: Barbell (Rear)",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0128_1.png",
+        "peak": "images/dual/ek_0128_2.png"
+      }
+    },
+    {
+      "id": "ek_0129",
+      "name_zh": "哑铃后撤箭步蹲",
+      "name_en": "Lunges: Dumbbell (Rear)",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings",
+        "glutes"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0129_1.png",
+        "peak": "images/dual/ek_0129_2.png"
+      }
+    },
+    {
+      "id": "ek_0130",
+      "name_zh": "哑铃深蹲",
+      "name_en": "Squats: Dumbbells",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "股四头肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0130_1.png",
+        "peak": "images/dual/ek_0130_2.png"
+      }
+    },
+    {
+      "id": "ek_0131",
+      "name_zh": "杠铃侧向深蹲",
+      "name_en": "Side Squats: Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腘绳肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0131_1.png",
+        "peak": "images/dual/ek_0131_2.png"
+      }
+    },
+    {
+      "id": "ek_0132",
+      "name_zh": "杠铃单腿分腿蹲",
+      "name_en": "Single Leg Squat with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0132_1.png",
+        "peak": "images/dual/ek_0132_2.png"
+      }
+    },
+    {
+      "id": "ek_0133",
+      "name_zh": "杠铃箱式触凳深蹲",
+      "name_en": "Squats: Barbell (to Bench)",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 臀大肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0133_1.png",
+        "peak": "images/dual/ek_0133_2.png"
+      }
+    },
+    {
+      "id": "ek_0134",
+      "name_zh": "杠铃登台阶",
+      "name_en": "Step Ups: Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0134_1.png",
+        "peak": "images/dual/ek_0134_2.png"
+      }
+    },
+    {
+      "id": "ek_0135",
+      "name_zh": "绳索站姿髋内收",
+      "name_en": "Hip Adduction",
+      "body_part": "腿部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "股四头肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "做好「龙门架/绳索」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0135_1.png",
+        "peak": "images/dual/ek_0135_2.png"
+      }
+    },
+    {
+      "id": "ek_0136",
+      "name_zh": "哑铃箱式触凳深蹲",
+      "name_en": "Squats: Dumbbells (to Bench)",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings",
+        "glutes"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0136_1.png",
+        "peak": "images/dual/ek_0136_2.png"
+      }
+    },
+    {
+      "id": "ek_0137",
+      "name_zh": "哑铃登台阶",
+      "name_en": "Step Ups: Dumbbell",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0137_1.png",
+        "peak": "images/dual/ek_0137_2.png"
+      }
+    },
+    {
+      "id": "ek_0138",
+      "name_zh": "杠铃颈前深蹲",
+      "name_en": "Front Squat with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0138_1.png",
+        "peak": "images/dual/ek_0138_2.png"
+      }
+    },
+    {
+      "id": "ek_0139",
+      "name_zh": "杠铃颈前箱式深蹲",
+      "name_en": "Front Squat to Bench with Barbells",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0139_1.png",
+        "peak": "images/dual/ek_0139_2.png"
+      }
+    },
+    {
+      "id": "ek_0140",
+      "name_zh": "哑铃十字深蹲平举",
+      "name_en": "Iron Cross: Dumbbell",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "股四头肌 · 斜方肌 · 臀大肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "traps",
+        "glutes",
+        "delts",
+        "lower_back",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "做好「哑铃」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0140_1.png",
+        "peak": "images/dual/ek_0140_2.png"
+      }
+    },
+    {
+      "id": "ek_0141",
+      "name_zh": "杰斐逊杠铃跨步深蹲",
+      "name_en": "Jefferson Squats: Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "腘绳肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0141_1.png",
+        "peak": "images/dual/ek_0141_2.png"
+      }
+    },
+    {
+      "id": "ek_0142",
+      "name_zh": "坐姿器械腿屈伸",
+      "name_en": "Leg Extensions",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "股四头肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0142_1.png",
+        "peak": "images/dual/ek_0142_2.png"
+      }
+    },
+    {
+      "id": "ek_0143",
+      "name_zh": "窄距倒蹬机腿举",
+      "name_en": "Narrow Stance Leg Press",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0143_1.png",
+        "peak": "images/dual/ek_0143_2.png"
+      }
+    },
+    {
+      "id": "ek_0144",
+      "name_zh": "卧姿器械深蹲",
+      "name_en": "Lying Squat",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0144_1.png",
+        "peak": "images/dual/ek_0144_2.png"
+      }
+    },
+    {
+      "id": "ek_0145",
+      "name_zh": "窄距器械哈克深蹲",
+      "name_en": "Narrow Stance Hack Squats",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "股四头肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0145_1.png",
+        "peak": "images/dual/ek_0145_2.png"
+      }
+    },
+    {
+      "id": "ek_0146",
+      "name_zh": "窄距杠铃深蹲",
+      "name_en": "Narrow Stance Squat with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 臀大肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0146_1.png",
+        "peak": "images/dual/ek_0146_2.png"
+      }
+    },
+    {
+      "id": "ek_0147",
+      "name_zh": "杠铃单腿后脚抬高蹲",
+      "name_en": "One Leg Squat with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings",
+        "glutes"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0147_1.png",
+        "peak": "images/dual/ek_0147_2.png"
+      }
+    },
+    {
+      "id": "ek_0148",
+      "name_zh": "单臂杠铃抓举",
+      "name_en": "One Arm Snatch with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 三角肌 · 腘绳肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "hamstrings",
+        "lower_back",
+        "abs",
+        "traps",
+        "calves"
+      ],
+      "cues_zh": [
+        "做好「杠铃」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0148_1.png",
+        "peak": "images/dual/ek_0148_2.png"
+      }
+    },
+    {
+      "id": "ek_0150",
+      "name_zh": "单臂侧提杠铃硬拉",
+      "name_en": "Dead Lift: Barbell (One Arm Side)",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腹直肌 · 臀大肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "abs",
+        "glutes",
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "以髋关节铰链为核心主导动作，全程保持背部平直不弓腰。",
+        "重心贴近身体中轴线，离心阶段感受臀部与腘绳肌充分拉长。",
+        "顶峰夹紧臀大肌完成伸髋，避免用下背部过度后仰代偿。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0150_1.png",
+        "peak": "images/dual/ek_0150_2.png"
+      }
+    },
+    {
+      "id": "ek_0151",
+      "name_zh": "杠铃过头深蹲",
+      "name_en": "Overhead Squat with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 臀大肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves",
+        "hamstrings",
+        "delts",
+        "lower_back"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0151_1.png",
+        "peak": "images/dual/ek_0151_2.png"
+      }
+    },
+    {
+      "id": "ek_0152",
+      "name_zh": "哑铃相扑宽距深蹲",
+      "name_en": "Pile Squat with Dumbbell",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "股四头肌 · 腘绳肌 · 腓肠肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0152_1.png",
+        "peak": "images/dual/ek_0152_2.png"
+      }
+    },
+    {
+      "id": "ek_0154",
+      "name_zh": "爆发力快速杠铃深蹲",
+      "name_en": "Speed Squats: Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0154_1.png",
+        "peak": "images/dual/ek_0154_2.png"
+      }
+    },
+    {
+      "id": "ek_0155",
+      "name_zh": "弹力带自重深蹲",
+      "name_en": "Squats: Exercise Bands",
+      "body_part": "腿部",
+      "equipment": "弹力带",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0155_1.png",
+        "peak": "images/dual/ek_0155_2.png"
+      }
+    },
+    {
+      "id": "ek_0156",
+      "name_zh": "坐姿器械髋外展",
+      "name_en": "Thigh Abductor",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "股四头肌 · 腘绳肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "做好「固定器械」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0156_1.png",
+        "peak": "images/dual/ek_0156_2.png"
+      }
+    },
+    {
+      "id": "ek_0157",
+      "name_zh": "坐姿器械髋内收",
+      "name_en": "Thigh Adductor",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "股四头肌 · 腘绳肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "做好「固定器械」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0157_1.png",
+        "peak": "images/dual/ek_0157_2.png"
+      }
+    },
+    {
+      "id": "ek_0158",
+      "name_zh": "负重杠铃片西斯深蹲",
+      "name_en": "Weighted Sissy Squat with Weight Plate",
+      "body_part": "腿部",
+      "equipment": "负重片",
+      "target_muscles_zh": "股四头肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0158_1.png",
+        "peak": "images/dual/ek_0158_2.png"
+      }
+    },
+    {
+      "id": "ek_0160",
+      "name_zh": "宽距杠铃相扑深蹲",
+      "name_en": "Wide Stance Squat with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0160_1.png",
+        "peak": "images/dual/ek_0160_2.png"
+      }
+    },
+    {
+      "id": "ek_0161",
+      "name_zh": "泽奇肘弯杠铃深蹲",
+      "name_en": "Zecher Squats",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "股四头肌 · 臀大肌 · 腘绳肌",
+      "primary_muscles": [
+        "quads"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0161_1.png",
+        "peak": "images/dual/ek_0161_2.png"
+      }
+    },
+    {
+      "id": "ek_0264",
+      "name_zh": "侧弓步哑铃弯举",
+      "name_en": "Lateral Lunge with Bicep Curl with Dumbbell",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "股四头肌 · 肱二头肌 · 腘绳肌",
+      "primary_muscles": [
+        "quads",
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0264_1.png",
+        "peak": "images/dual/ek_0264_2.png"
+      }
+    },
+    {
+      "id": "ek_0270",
+      "name_zh": "踝关节绕环热身",
+      "name_en": "Ankle Circles",
+      "body_part": "腿部",
+      "equipment": "自重",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "做好「自重」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0270_1.png",
+        "peak": "images/dual/ek_0270_2.png"
+      }
+    },
+    {
+      "id": "ek_0271",
+      "name_zh": "平衡板踝关节稳定",
+      "name_en": "Balance Board",
+      "body_part": "腿部",
+      "equipment": "自重",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌 · 股四头肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [
+        "quads",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "做好「自重」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0271_1.png",
+        "peak": "images/dual/ek_0271_2.png"
+      }
+    },
+    {
+      "id": "ek_0272",
+      "name_zh": "坐姿杠铃提踵",
+      "name_en": "Seated Calf Raise with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0272_1.png",
+        "peak": "images/dual/ek_0272_2.png"
+      }
+    },
+    {
+      "id": "ek_0273",
+      "name_zh": "倒蹬机脚尖提踵",
+      "name_en": "Calves Press on Leg Machine",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0273_1.png",
+        "peak": "images/dual/ek_0273_2.png"
+      }
+    },
+    {
+      "id": "ek_0274",
+      "name_zh": "弹力带提踵",
+      "name_en": "Calf Raises with Band",
+      "body_part": "腿部",
+      "equipment": "弹力带",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0274_1.png",
+        "peak": "images/dual/ek_0274_2.png"
+      }
+    },
+    {
+      "id": "ek_0275",
+      "name_zh": "俯身驴式提踵",
+      "name_en": "Donkey Calf Raises",
+      "body_part": "腿部",
+      "equipment": "自重",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0275_1.png",
+        "peak": "images/dual/ek_0275_2.png"
+      }
+    },
+    {
+      "id": "ek_0276",
+      "name_zh": "坐姿单腿哑铃提踵",
+      "name_en": "Seated One Leg Calf Raise with Dumbbell",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0276_1.png",
+        "peak": "images/dual/ek_0276_2.png"
+      }
+    },
+    {
+      "id": "ek_0277",
+      "name_zh": "膝关节绕环热身",
+      "name_en": "Knee Circles",
+      "body_part": "腿部",
+      "equipment": "自重",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌 · 腘绳肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "做好「自重」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0277_1.png",
+        "peak": "images/dual/ek_0277_2.png"
+      }
+    },
+    {
+      "id": "ek_0278",
+      "name_zh": "站姿杠铃前后摇摆提踵",
+      "name_en": "Rocking Standing Calf Raise with Barbell",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0278_1.png",
+        "peak": "images/dual/ek_0278_2.png"
+      }
+    },
+    {
+      "id": "ek_0279",
+      "name_zh": "器械坐姿提踵",
+      "name_en": "Seated Calf Raise using Machine",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0279_1.png",
+        "peak": "images/dual/ek_0279_2.png"
+      }
+    },
+    {
+      "id": "ek_0280",
+      "name_zh": "史密斯机反向勾脚提踵",
+      "name_en": "Smith Machine Reverse Calf Raises",
+      "body_part": "腿部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0280_1.png",
+        "peak": "images/dual/ek_0280_2.png"
+      }
+    },
+    {
+      "id": "ek_0281",
+      "name_zh": "站姿杠铃提踵",
+      "name_en": "Standing Barbell Calf Raise",
+      "body_part": "腿部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0281_1.png",
+        "peak": "images/dual/ek_0281_2.png"
+      }
+    },
+    {
+      "id": "ek_0282",
+      "name_zh": "器械站姿提踵",
+      "name_en": "Standing Calf Raises using Machine",
+      "body_part": "腿部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0282_1.png",
+        "peak": "images/dual/ek_0282_2.png"
+      }
+    },
+    {
+      "id": "ek_0283",
+      "name_zh": "站姿哑铃提踵",
+      "name_en": "Standing Calf Raise with Dumbbell",
+      "body_part": "腿部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0283_1.png",
+        "peak": "images/dual/ek_0283_2.png"
+      }
+    },
+    {
+      "id": "ek_0001",
+      "name_zh": "颈部静态前后抗阻",
+      "name_en": "Static Neck Flexion and Extension",
+      "body_part": "肩部",
+      "equipment": "自重",
+      "target_muscles_zh": "斜方肌",
+      "primary_muscles": [
+        "traps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0001_1.png",
+        "peak": "images/dual/ek_0001_2.png"
+      }
+    },
+    {
+      "id": "ek_0002",
+      "name_zh": "颈部静态侧屈抗阻",
+      "name_en": "Static Neck Side Flexion",
+      "body_part": "肩部",
+      "equipment": "自重",
+      "target_muscles_zh": "斜方肌",
+      "primary_muscles": [
+        "traps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "做好「自重」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0002_1.png",
+        "peak": "images/dual/ek_0002_2.png"
+      }
+    },
+    {
+      "id": "ek_0003",
+      "name_zh": "器械坐姿推肩",
+      "name_en": "Seated Shoulder Press Machine",
+      "body_part": "肩部",
+      "equipment": "固定器械",
+      "target_muscles_zh": "三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0003_1.png",
+        "peak": "images/dual/ek_0003_2.png"
+      }
+    },
+    {
+      "id": "ek_0004",
+      "name_zh": "坐姿杠铃军式推举",
+      "name_en": "Seated Military Press",
+      "body_part": "肩部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0004_1.png",
+        "peak": "images/dual/ek_0004_2.png"
+      }
+    },
+    {
+      "id": "ek_0005",
+      "name_zh": "哑铃耸肩",
+      "name_en": "Shoulder Shrugs: Dumbbell",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "斜方肌",
+      "primary_muscles": [
+        "traps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0005_1.png",
+        "peak": "images/dual/ek_0005_2.png"
+      }
+    },
+    {
+      "id": "ek_0006",
+      "name_zh": "阿诺德哑铃推举",
+      "name_en": "Arnold Press",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 肱三头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0006_1.png",
+        "peak": "images/dual/ek_0006_2.png"
+      }
+    },
+    {
+      "id": "ek_0007",
+      "name_zh": "杠铃前平举",
+      "name_en": "Front Barbell Raises",
+      "body_part": "肩部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "三角肌 · 胸大肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0007_1.png",
+        "peak": "images/dual/ek_0007_2.png"
+      }
+    },
+    {
+      "id": "ek_0008",
+      "name_zh": "龙门架绳索前平举",
+      "name_en": "Front Cable Raises",
+      "body_part": "肩部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "三角肌 · 胸大肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0008_1.png",
+        "peak": "images/dual/ek_0008_2.png"
+      }
+    },
+    {
+      "id": "ek_0009",
+      "name_zh": "龙门架绳索耸肩",
+      "name_en": "Shoulder Shrugs: Cable",
+      "body_part": "肩部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "斜方肌 · 三角肌",
+      "primary_muscles": [
+        "traps"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0009_1.png",
+        "peak": "images/dual/ek_0009_2.png"
+      }
+    },
+    {
+      "id": "ek_0010",
+      "name_zh": "哑铃交替前平举",
+      "name_en": "Front Raises",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 胸大肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0010_1.png",
+        "peak": "images/dual/ek_0010_2.png"
+      }
+    },
+    {
+      "id": "ek_0011",
+      "name_zh": "坐姿杠铃推举",
+      "name_en": "Seated Barbell Shoulder Press",
+      "body_part": "肩部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "三角肌 · 肱三头肌 · 胸大肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "chest"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0011_1.png",
+        "peak": "images/dual/ek_0011_2.png"
+      }
+    },
+    {
+      "id": "ek_0012",
+      "name_zh": "坐姿哑铃推举",
+      "name_en": "Dumbbell Shoulder Press",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 肱三头肌 · 胸大肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "chest"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0012_1.png",
+        "peak": "images/dual/ek_0012_2.png"
+      }
+    },
+    {
+      "id": "ek_0013",
+      "name_zh": "史密斯机直立划船",
+      "name_en": "Upright Row: Smith Machine",
+      "body_part": "肩部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0013_1.png",
+        "peak": "images/dual/ek_0013_2.png"
+      }
+    },
+    {
+      "id": "ek_0014",
+      "name_zh": "杠铃直立划船",
+      "name_en": "Upright Barbell Rows",
+      "body_part": "肩部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0014_1.png",
+        "peak": "images/dual/ek_0014_2.png"
+      }
+    },
+    {
+      "id": "ek_0015",
+      "name_zh": "龙门架绳索直立划船",
+      "name_en": "Upright Cable Row",
+      "body_part": "肩部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0015_1.png",
+        "peak": "images/dual/ek_0015_2.png"
+      }
+    },
+    {
+      "id": "ek_0016",
+      "name_zh": "哑铃直立划船",
+      "name_en": "Upright Row: Dumbbell",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0016_1.png",
+        "peak": "images/dual/ek_0016_2.png"
+      }
+    },
+    {
+      "id": "ek_0017",
+      "name_zh": "俯身绳索侧平举",
+      "name_en": "Bent-over Lateral Cable Raises",
+      "body_part": "肩部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "三角肌 · 斜方肌 · 背阔肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "traps",
+        "lats"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0017_1.png",
+        "peak": "images/dual/ek_0017_2.png"
+      }
+    },
+    {
+      "id": "ek_0018",
+      "name_zh": "站姿哑铃侧平举",
+      "name_en": "Lateral Dumbbell Raises",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0018_1.png",
+        "peak": "images/dual/ek_0018_2.png"
+      }
+    },
+    {
+      "id": "ek_0019",
+      "name_zh": "瑞士球贴墙绕环",
+      "name_en": "Ball Wall Circles",
+      "body_part": "肩部",
+      "equipment": "健身球",
+      "target_muscles_zh": "三角肌 · 肱二头肌 · 肱三头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "triceps"
+      ],
+      "cues_zh": [
+        "做好「健身球」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0019_1.png",
+        "peak": "images/dual/ek_0019_2.png"
+      }
+    },
+    {
+      "id": "ek_0020",
+      "name_zh": "弹力带后束反向飞鸟",
+      "name_en": "Back Fly's with Exercise Band",
+      "body_part": "肩部",
+      "equipment": "弹力带",
+      "target_muscles_zh": "三角肌 · 肱三头肌 · 背阔肌",
+      "primary_muscles": [
+        "rear_delts"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "lats"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0020_1.png",
+        "peak": "images/dual/ek_0020_2.png"
+      }
+    },
+    {
+      "id": "ek_0022",
+      "name_zh": "史密斯机后束划船",
+      "name_en": "Smith Machine Rear Deltoid Row",
+      "body_part": "肩部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "rear_delts"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0022_1.png",
+        "peak": "images/dual/ek_0022_2.png"
+      }
+    },
+    {
+      "id": "ek_0023",
+      "name_zh": "俯卧哑铃后束飞鸟",
+      "name_en": "Lying Rear Lateral Raise",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌",
+      "primary_muscles": [
+        "rear_delts"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0023_1.png",
+        "peak": "images/dual/ek_0023_2.png"
+      }
+    },
+    {
+      "id": "ek_0024",
+      "name_zh": "哑铃后束划船",
+      "name_en": "Rear Deltoid Row Dumbbell",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 肱二头肌 · 斜方肌",
+      "primary_muscles": [
+        "rear_delts"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "traps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0024_1.png",
+        "peak": "images/dual/ek_0024_2.png"
+      }
+    },
+    {
+      "id": "ek_0028",
+      "name_zh": "杠铃后束宽握划船",
+      "name_en": "Rear Deltoid Row Barbell",
+      "body_part": "肩部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "rear_delts"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0028_1.png",
+        "peak": "images/dual/ek_0028_2.png"
+      }
+    },
+    {
+      "id": "ek_0030",
+      "name_zh": "杠铃耸肩",
+      "name_en": "Barbell Shrugs",
+      "body_part": "肩部",
+      "equipment": "杠铃",
+      "target_muscles_zh": "斜方肌",
+      "primary_muscles": [
+        "traps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0030_1.png",
+        "peak": "images/dual/ek_0030_2.png"
+      }
+    },
+    {
+      "id": "ek_0031",
+      "name_zh": "上斜哑铃推肩",
+      "name_en": "Incline Shoulder Press Dumbbell",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0031_1.png",
+        "peak": "images/dual/ek_0031_2.png"
+      }
+    },
+    {
+      "id": "ek_0032",
+      "name_zh": "头靠斜凳俯身飞鸟",
+      "name_en": "Bent Over Rear Deltoid Raise With Head On Bench",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌",
+      "primary_muscles": [
+        "rear_delts"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0032_1.png",
+        "peak": "images/dual/ek_0032_2.png"
+      }
+    },
+    {
+      "id": "ek_0033",
+      "name_zh": "双手哑铃前平举",
+      "name_en": "Front Dumbbell Raise",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0033_1.png",
+        "peak": "images/dual/ek_0033_2.png"
+      }
+    },
+    {
+      "id": "ek_0034",
+      "name_zh": "绳索肩袖内旋",
+      "name_en": "Internal Cable Rotation",
+      "body_part": "肩部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "做好「龙门架/绳索」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0034_1.png",
+        "peak": "images/dual/ek_0034_2.png"
+      }
+    },
+    {
+      "id": "ek_0035",
+      "name_zh": "坐姿绳索后束飞鸟",
+      "name_en": "Seated Rear Lateral Cable Raise",
+      "body_part": "肩部",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "三角肌",
+      "primary_muscles": [
+        "rear_delts"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0035_1.png",
+        "peak": "images/dual/ek_0035_2.png"
+      }
+    },
+    {
+      "id": "ek_0037",
+      "name_zh": "俯卧单臂哑铃后束飞鸟",
+      "name_en": "Lying One Arm Rear Lateral Raise",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌",
+      "primary_muscles": [
+        "rear_delts"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0037_1.png",
+        "peak": "images/dual/ek_0037_2.png"
+      }
+    },
+    {
+      "id": "ek_0038",
+      "name_zh": "单臂哑铃推举",
+      "name_en": "One Arm Dumbbell Shoulder Press",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 肱三头肌 · 肱二头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "biceps"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0038_1.png",
+        "peak": "images/dual/ek_0038_2.png"
+      }
+    },
+    {
+      "id": "ek_0039",
+      "name_zh": "单臂哑铃直立划船",
+      "name_en": "Upright Row: Dumbbell (One Arm)",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 斜方肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "traps"
+      ],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0039_1.png",
+        "peak": "images/dual/ek_0039_2.png"
+      }
+    },
+    {
+      "id": "ek_0040",
+      "name_zh": "站姿哑铃平举",
+      "name_en": "Dumbbell Raise",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 肱二头肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0040_1.png",
+        "peak": "images/dual/ek_0040_2.png"
+      }
+    },
+    {
+      "id": "ek_0041",
+      "name_zh": "史密斯机耸肩",
+      "name_en": "Shoulder Shrugs: Smith Machine",
+      "body_part": "肩部",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "三角肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0041_1.png",
+        "peak": "images/dual/ek_0041_2.png"
+      }
+    },
+    {
+      "id": "ek_0090",
+      "name_zh": "窄距对握引体向上",
+      "name_en": "Narrow Parallel Grip Chin-ups",
+      "body_part": "肩部",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "三角肌 · 背阔肌",
+      "primary_muscles": [
+        "delts",
+        "lats"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0090_1.png",
+        "peak": "images/dual/ek_0090_2.png"
+      }
+    },
+    {
+      "id": "ek_0300",
+      "name_zh": "古巴哑铃旋转推举",
+      "name_en": "Cuban Dumbbell Press",
+      "body_part": "肩部",
+      "equipment": "哑铃",
+      "target_muscles_zh": "三角肌 · 背阔肌",
+      "primary_muscles": [
+        "delts"
+      ],
+      "secondary_muscles": [
+        "lats"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0300_1.png",
+        "peak": "images/dual/ek_0300_2.png"
+      }
+    },
+    {
+      "id": "ek_0162",
+      "name_zh": "平板凳支撑反屈伸",
+      "name_en": "Bench Dips",
+      "body_part": "手臂",
+      "equipment": "自重",
+      "target_muscles_zh": "肱三头肌 · 胸大肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0162_1.png",
+        "peak": "images/dual/ek_0162_2.png"
+      }
+    },
+    {
+      "id": "ek_0163",
+      "name_zh": "上斜绳索三头下压",
+      "name_en": "Incline Pushdown with Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0163_1.png",
+        "peak": "images/dual/ek_0163_2.png"
+      }
+    },
+    {
+      "id": "ek_0164",
+      "name_zh": "上斜绳索颈后臂屈伸",
+      "name_en": "Triceps Extension: Cable (Incline)",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0164_1.png",
+        "peak": "images/dual/ek_0164_2.png"
+      }
+    },
+    {
+      "id": "ek_0165",
+      "name_zh": "仰卧绳索三头臂屈伸",
+      "name_en": "Lying Tricep Extension with Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0165_1.png",
+        "peak": "images/dual/ek_0165_2.png"
+      }
+    },
+    {
+      "id": "ek_0166",
+      "name_zh": "单臂绳索三头臂屈伸",
+      "name_en": "One Arm Tricep Extension with Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0166_1.png",
+        "peak": "images/dual/ek_0166_2.png"
+      }
+    },
+    {
+      "id": "ek_0167",
+      "name_zh": "站姿双手哑铃颈后臂屈伸",
+      "name_en": "Standing Triceps Extension",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0167_1.png",
+        "peak": "images/dual/ek_0167_2.png"
+      }
+    },
+    {
+      "id": "ek_0168",
+      "name_zh": "下斜窄握卧推接碎颅臂屈伸",
+      "name_en": "Decline Close Grip Bench to Skull Crusher",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌 · 胸大肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0168_1.png",
+        "peak": "images/dual/ek_0168_2.png"
+      }
+    },
+    {
+      "id": "ek_0169",
+      "name_zh": "下斜哑铃三头臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Decline)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0169_1.png",
+        "peak": "images/dual/ek_0169_2.png"
+      }
+    },
+    {
+      "id": "ek_0170",
+      "name_zh": "下斜曲杆杠铃臂屈伸",
+      "name_en": "Triceps Extension: EZ Bar Barbell (Decline)",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0170_1.png",
+        "peak": "images/dual/ek_0170_2.png"
+      }
+    },
+    {
+      "id": "ek_0171",
+      "name_zh": "器械坐姿三头臂屈伸",
+      "name_en": "Triceps Dips: Machine",
+      "body_part": "手臂",
+      "equipment": "固定器械",
+      "target_muscles_zh": "肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0171_1.png",
+        "peak": "images/dual/ek_0171_2.png"
+      }
+    },
+    {
+      "id": "ek_0172",
+      "name_zh": "双杠自重三头臂屈伸",
+      "name_en": "Triceps Dips: Body Weight",
+      "body_part": "手臂",
+      "equipment": "自重",
+      "target_muscles_zh": "肱三头肌 · 三角肌 · 胸大肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "delts",
+        "chest"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0172_1.png",
+        "peak": "images/dual/ek_0172_2.png"
+      }
+    },
+    {
+      "id": "ek_0173",
+      "name_zh": "单臂哑铃颈后臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (One Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0173_1.png",
+        "peak": "images/dual/ek_0173_2.png"
+      }
+    },
+    {
+      "id": "ek_0174",
+      "name_zh": "上斜杠铃三头臂屈伸",
+      "name_en": "Triceps Extension: Barbell (Incline)",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0174_1.png",
+        "peak": "images/dual/ek_0174_2.png"
+      }
+    },
+    {
+      "id": "ek_0175",
+      "name_zh": "JM杠铃三头推举",
+      "name_en": "JM Press",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0175_1.png",
+        "peak": "images/dual/ek_0175_2.png"
+      }
+    },
+    {
+      "id": "ek_0176",
+      "name_zh": "跪姿绳索集中臂屈伸",
+      "name_en": "Kneeling Triceps Concentration Extension with Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0176_1.png",
+        "peak": "images/dual/ek_0176_2.png"
+      }
+    },
+    {
+      "id": "ek_0177",
+      "name_zh": "跪姿绳索过头臂屈伸",
+      "name_en": "Triceps Extension: Cable (Kneeling)",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0177_1.png",
+        "peak": "images/dual/ek_0177_2.png"
+      }
+    },
+    {
+      "id": "ek_0178",
+      "name_zh": "低位绳索过头三头臂屈伸",
+      "name_en": "Triceps Extension: Cable (Low)",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0178_1.png",
+        "peak": "images/dual/ek_0178_2.png"
+      }
+    },
+    {
+      "id": "ek_0179",
+      "name_zh": "仰卧窄握杠铃颈后臂屈伸",
+      "name_en": "Triceps Extension: Barbell (Lying, Close Grip, Behind the Head)",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0179_1.png",
+        "peak": "images/dual/ek_0179_2.png"
+      }
+    },
+    {
+      "id": "ek_0180",
+      "name_zh": "仰卧窄握杠铃推下颌",
+      "name_en": "Lying Close Grip Triceps Press to Chin with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0180_1.png",
+        "peak": "images/dual/ek_0180_2.png"
+      }
+    },
+    {
+      "id": "ek_0181",
+      "name_zh": "仰卧哑铃三头臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Lying)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0181_1.png",
+        "peak": "images/dual/ek_0181_2.png"
+      }
+    },
+    {
+      "id": "ek_0182",
+      "name_zh": "仰卧过脸单臂哑铃臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Lying, Across Face)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0182_1.png",
+        "peak": "images/dual/ek_0182_2.png"
+      }
+    },
+    {
+      "id": "ek_0183",
+      "name_zh": "仰卧杠铃三头臂屈伸(碎颅)",
+      "name_en": "Lying Triceps Press with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌 · 胸大肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0183_1.png",
+        "peak": "images/dual/ek_0183_2.png"
+      }
+    },
+    {
+      "id": "ek_0184",
+      "name_zh": "仰卧双臂哑铃颈后臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Lying Two Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0184_1.png",
+        "peak": "images/dual/ek_0184_2.png"
+      }
+    },
+    {
+      "id": "ek_0185",
+      "name_zh": "复古杠铃反手三头臂屈伸",
+      "name_en": "Old School Reverse Extensions",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0185_1.png",
+        "peak": "images/dual/ek_0185_2.png"
+      }
+    },
+    {
+      "id": "ek_0186",
+      "name_zh": "单臂正握哑铃臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Single Arm, Pronated)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0186_1.png",
+        "peak": "images/dual/ek_0186_2.png"
+      }
+    },
+    {
+      "id": "ek_0187",
+      "name_zh": "单臂反握哑铃臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Single Arm, Supinated)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0187_1.png",
+        "peak": "images/dual/ek_0187_2.png"
+      }
+    },
+    {
+      "id": "ek_0188",
+      "name_zh": "窄距钻石俯卧撑",
+      "name_en": "Close Triceps Pushup",
+      "body_part": "手臂",
+      "equipment": "自重",
+      "target_muscles_zh": "肱三头肌 · 胸大肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "做好「自重」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0188_1.png",
+        "peak": "images/dual/ek_0188_2.png"
+      }
+    },
+    {
+      "id": "ek_0189",
+      "name_zh": "反握绳索三头下压",
+      "name_en": "Reverse Grip Triceps Pushdown",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0189_1.png",
+        "peak": "images/dual/ek_0189_2.png"
+      }
+    },
+    {
+      "id": "ek_0190",
+      "name_zh": "反握平板杠铃卧推",
+      "name_en": "Bench Press: Barbell (Reverse Triceps)",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌 · 胸大肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0190_1.png",
+        "peak": "images/dual/ek_0190_2.png"
+      }
+    },
+    {
+      "id": "ek_0191",
+      "name_zh": "坐姿单臂哑铃颈后臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Seated, One Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0191_1.png",
+        "peak": "images/dual/ek_0191_2.png"
+      }
+    },
+    {
+      "id": "ek_0192",
+      "name_zh": "坐姿双手哑铃颈后臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Seated, Two Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0192_1.png",
+        "peak": "images/dual/ek_0192_2.png"
+      }
+    },
+    {
+      "id": "ek_0193",
+      "name_zh": "坐姿杠铃过头臂屈伸",
+      "name_en": "Triceps Extension: Barbell (Seated, Overhead)",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0193_1.png",
+        "peak": "images/dual/ek_0193_2.png"
+      }
+    },
+    {
+      "id": "ek_0194",
+      "name_zh": "坐姿哑铃过头三头推举",
+      "name_en": "Seated Triceps Press with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0194_1.png",
+        "peak": "images/dual/ek_0194_2.png"
+      }
+    },
+    {
+      "id": "ek_0195",
+      "name_zh": "史密斯机窄握卧推",
+      "name_en": "Bench Press: Smith Machine (Close Grip)",
+      "body_part": "手臂",
+      "equipment": "史密斯机",
+      "target_muscles_zh": "肱三头肌 · 胸大肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0195_1.png",
+        "peak": "images/dual/ek_0195_2.png"
+      }
+    },
+    {
+      "id": "ek_0196",
+      "name_zh": "俯身单臂哑铃臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Bent-Over, One Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0196_1.png",
+        "peak": "images/dual/ek_0196_2.png"
+      }
+    },
+    {
+      "id": "ek_0197",
+      "name_zh": "俯身双臂哑铃臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Bent-Over, Two Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0197_1.png",
+        "peak": "images/dual/ek_0197_2.png"
+      }
+    },
+    {
+      "id": "ek_0198",
+      "name_zh": "站姿双臂哑铃过头臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Standing)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0198_1.png",
+        "peak": "images/dual/ek_0198_2.png"
+      }
+    },
+    {
+      "id": "ek_0199",
+      "name_zh": "低位单臂绳索臂屈伸",
+      "name_en": "Triceps Extension: Cable (One Arm, Low-Pulley)",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0199_1.png",
+        "peak": "images/dual/ek_0199_2.png"
+      }
+    },
+    {
+      "id": "ek_0200",
+      "name_zh": "站姿单臂哑铃颈后臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Standing, One Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0200_1.png",
+        "peak": "images/dual/ek_0200_2.png"
+      }
+    },
+    {
+      "id": "ek_0201",
+      "name_zh": "站姿杠铃颈后臂屈伸",
+      "name_en": "Triceps Extension: Barbell (Standing, Overhead)",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0201_1.png",
+        "peak": "images/dual/ek_0201_2.png"
+      }
+    },
+    {
+      "id": "ek_0202",
+      "name_zh": "站姿毛巾自重三头抗阻",
+      "name_en": "Triceps Extension: Towel (Standing)",
+      "body_part": "手臂",
+      "equipment": "自重",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0202_1.png",
+        "peak": "images/dual/ek_0202_2.png"
+      }
+    },
+    {
+      "id": "ek_0203",
+      "name_zh": "仰卧哑铃泰特推举",
+      "name_en": "Tate Press with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "起始位沉肩收紧核心，保持脊柱中立与稳定支撑面。",
+        "下放离心阶段控制 2 秒，感受目标肌群充分拉伸不借力。",
+        "推起呼气发力至顶端微锁肘，避免耸肩或腰部过度反弓。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0203_1.png",
+        "peak": "images/dual/ek_0203_2.png"
+      }
+    },
+    {
+      "id": "ek_0204",
+      "name_zh": "俯身哑铃三头后踢臂屈伸",
+      "name_en": "Triceps Kickback with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0204_1.png",
+        "peak": "images/dual/ek_0204_2.png"
+      }
+    },
+    {
+      "id": "ek_0205",
+      "name_zh": "直杆绳索三头下压",
+      "name_en": "Triceps Pushdown: Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0205_1.png",
+        "peak": "images/dual/ek_0205_2.png"
+      }
+    },
+    {
+      "id": "ek_0206",
+      "name_zh": "麻绳绳索三头下压",
+      "name_en": "Triceps Pushdown: Cable (Rope)",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0206_1.png",
+        "peak": "images/dual/ek_0206_2.png"
+      }
+    },
+    {
+      "id": "ek_0207",
+      "name_zh": "V把绳索三头下压",
+      "name_en": "Triceps Pushdown: Cable (V-Bar)",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0207_1.png",
+        "peak": "images/dual/ek_0207_2.png"
+      }
+    },
+    {
+      "id": "ek_0209",
+      "name_zh": "上斜哑铃三头臂屈伸",
+      "name_en": "Triceps Extension: Dumbbell (Incline)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌 · 三角肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "大臂与肘关节固定在目标角度，仅通过前臂屈伸驱动动作。",
+        "呼气伸肘至顶峰挤压肱三头肌，避免肘部大幅外翻或耸肩。",
+        "离心回收保持缓慢受控，充分拉伸三头肌长头后进入下一次。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0209_1.png",
+        "peak": "images/dual/ek_0209_2.png"
+      }
+    },
+    {
+      "id": "ek_0210",
+      "name_zh": "器械坐姿三头臂屈伸(单轴)",
+      "name_en": "Triceps Extension: Machine",
+      "body_part": "手臂",
+      "equipment": "固定器械",
+      "target_muscles_zh": "肱三头肌",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0210_1.png",
+        "peak": "images/dual/ek_0210_2.png"
+      }
+    },
+    {
+      "id": "ek_0211",
+      "name_zh": "站姿直杆杠铃弯举",
+      "name_en": "Biceps Curl: Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌 · 三角肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0211_1.png",
+        "peak": "images/dual/ek_0211_2.png"
+      }
+    },
+    {
+      "id": "ek_0212",
+      "name_zh": "站姿低位绳索弯举",
+      "name_en": "Standing Biceps Curl with Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱二头肌 · 三角肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "delts"
+      ],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0212_1.png",
+        "peak": "images/dual/ek_0212_2.png"
+      }
+    },
+    {
+      "id": "ek_0213",
+      "name_zh": "哑铃交替锤式弯举",
+      "name_en": "Alternating Hammer Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0213_1.png",
+        "peak": "images/dual/ek_0213_2.png"
+      }
+    },
+    {
+      "id": "ek_0214",
+      "name_zh": "上斜哑铃交替弯举",
+      "name_en": "Alternating Incline Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0214_1.png",
+        "peak": "images/dual/ek_0214_2.png"
+      }
+    },
+    {
+      "id": "ek_0215",
+      "name_zh": "俯卧上斜杠铃蜘蛛弯举",
+      "name_en": "Lying Incline Curl with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0215_1.png",
+        "peak": "images/dual/ek_0215_2.png"
+      }
+    },
+    {
+      "id": "ek_0216",
+      "name_zh": "绳索麻绳锤式弯举",
+      "name_en": "Hammer Curls with Rope and Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0216_1.png",
+        "peak": "images/dual/ek_0216_2.png"
+      }
+    },
+    {
+      "id": "ek_0217",
+      "name_zh": "牧师凳绳索弯举",
+      "name_en": "Preacher Curl: Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0217_1.png",
+        "peak": "images/dual/ek_0217_2.png"
+      }
+    },
+    {
+      "id": "ek_0218",
+      "name_zh": "窄握EZ曲杆杠铃弯举",
+      "name_en": "Close Grip EZ Bar Curl with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0218_1.png",
+        "peak": "images/dual/ek_0218_2.png"
+      }
+    },
+    {
+      "id": "ek_0219",
+      "name_zh": "窄握站姿杠铃弯举",
+      "name_en": "Close Grip Standing Biceps Curls with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0219_1.png",
+        "peak": "images/dual/ek_0219_2.png"
+      }
+    },
+    {
+      "id": "ek_0220",
+      "name_zh": "坐姿哑铃集中弯举",
+      "name_en": "Concentration Curls with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0220_1.png",
+        "peak": "images/dual/ek_0220_2.png"
+      }
+    },
+    {
+      "id": "ek_0221",
+      "name_zh": "哑铃斜跨胸前锤式弯举",
+      "name_en": "Cross Body Hammer Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0221_1.png",
+        "peak": "images/dual/ek_0221_2.png"
+      }
+    },
+    {
+      "id": "ek_0222",
+      "name_zh": "杠铃贴身拖拽弯举",
+      "name_en": "Drag Curl with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0222_1.png",
+        "peak": "images/dual/ek_0222_2.png"
+      }
+    },
+    {
+      "id": "ek_0223",
+      "name_zh": "站姿哑铃交替弯举",
+      "name_en": "Alternating Bicep Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0223_1.png",
+        "peak": "images/dual/ek_0223_2.png"
+      }
+    },
+    {
+      "id": "ek_0224",
+      "name_zh": "站姿双臂哑铃弯举",
+      "name_en": "Biceps Curl: Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0224_1.png",
+        "peak": "images/dual/ek_0224_2.png"
+      }
+    },
+    {
+      "id": "ek_0225",
+      "name_zh": "俯卧上斜哑铃弯举",
+      "name_en": "Prone Incline Biceps Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0225_1.png",
+        "peak": "images/dual/ek_0225_2.png"
+      }
+    },
+    {
+      "id": "ek_0226",
+      "name_zh": "EZ曲杆杠铃弯举",
+      "name_en": "EZ Bar Curl with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0226_1.png",
+        "peak": "images/dual/ek_0226_2.png"
+      }
+    },
+    {
+      "id": "ek_0227",
+      "name_zh": "站姿双臂哑铃锤式弯举",
+      "name_en": "Biceps Curl: Dumbbell (Hammer)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0227_1.png",
+        "peak": "images/dual/ek_0227_2.png"
+      }
+    },
+    {
+      "id": "ek_0228",
+      "name_zh": "上斜凳哑铃屈臂弯举",
+      "name_en": "Flexor Incline Curls with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0228_1.png",
+        "peak": "images/dual/ek_0228_2.png"
+      }
+    },
+    {
+      "id": "ek_0229",
+      "name_zh": "高位龙门架双臂弯举",
+      "name_en": "High Cable Curls",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱二头肌 · 肱三头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0229_1.png",
+        "peak": "images/dual/ek_0229_2.png"
+      }
+    },
+    {
+      "id": "ek_0230",
+      "name_zh": "上斜凳哑铃弯举",
+      "name_en": "Incline Biceps Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0230_1.png",
+        "peak": "images/dual/ek_0230_2.png"
+      }
+    },
+    {
+      "id": "ek_0231",
+      "name_zh": "上斜外旋哑铃弯举",
+      "name_en": "Incline Inner Biceps Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0231_1.png",
+        "peak": "images/dual/ek_0231_2.png"
+      }
+    },
+    {
+      "id": "ek_0232",
+      "name_zh": "仰卧绳索二头弯举",
+      "name_en": "Lying Bicep Cable Curl",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0232_1.png",
+        "peak": "images/dual/ek_0232_2.png"
+      }
+    },
+    {
+      "id": "ek_0233",
+      "name_zh": "仰卧窄握绳索弯举",
+      "name_en": "Lying Close Grip Biceps Curls with Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0233_1.png",
+        "peak": "images/dual/ek_0233_2.png"
+      }
+    },
+    {
+      "id": "ek_0234",
+      "name_zh": "高位平板俯卧杠铃弯举",
+      "name_en": "Lying High Bench Biceps Curl with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0234_1.png",
+        "peak": "images/dual/ek_0234_2.png"
+      }
+    },
+    {
+      "id": "ek_0235",
+      "name_zh": "仰卧哑铃二头弯举",
+      "name_en": "Lying Supine Biceps Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0235_1.png",
+        "peak": "images/dual/ek_0235_2.png"
+      }
+    },
+    {
+      "id": "ek_0236",
+      "name_zh": "器械牧师凳弯举",
+      "name_en": "Preacher Curl: Machine",
+      "body_part": "手臂",
+      "equipment": "固定器械",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0236_1.png",
+        "peak": "images/dual/ek_0236_2.png"
+      }
+    },
+    {
+      "id": "ek_0237",
+      "name_zh": "单臂哑铃牧师凳弯举",
+      "name_en": "Preacher Curl: Dumbbell (One Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0237_1.png",
+        "peak": "images/dual/ek_0237_2.png"
+      }
+    },
+    {
+      "id": "ek_0238",
+      "name_zh": "龙门架过头绳索弯举",
+      "name_en": "Overhead Curl with Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0238_1.png",
+        "peak": "images/dual/ek_0238_2.png"
+      }
+    },
+    {
+      "id": "ek_0239",
+      "name_zh": "杠铃牧师凳弯举",
+      "name_en": "Preacher Curl: Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0239_1.png",
+        "peak": "images/dual/ek_0239_2.png"
+      }
+    },
+    {
+      "id": "ek_0240",
+      "name_zh": "哑铃牧师凳锤式弯举",
+      "name_en": "Preacher Curl: Dumbbell (Hammer)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0240_1.png",
+        "peak": "images/dual/ek_0240_2.png"
+      }
+    },
+    {
+      "id": "ek_0241",
+      "name_zh": "反握杠铃片弯举",
+      "name_en": "Reverse Plate Curls with Weight",
+      "body_part": "手臂",
+      "equipment": "负重片",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0241_1.png",
+        "peak": "images/dual/ek_0241_2.png"
+      }
+    },
+    {
+      "id": "ek_0242",
+      "name_zh": "坐姿窄握杠铃集中弯举",
+      "name_en": "Seated Close Grip Concentration Curls with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0242_1.png",
+        "peak": "images/dual/ek_0242_2.png"
+      }
+    },
+    {
+      "id": "ek_0243",
+      "name_zh": "坐姿哑铃弯举",
+      "name_en": "Seated Bicep Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0243_1.png",
+        "peak": "images/dual/ek_0243_2.png"
+      }
+    },
+    {
+      "id": "ek_0244",
+      "name_zh": "坐姿外旋哑铃弯举",
+      "name_en": "Seated Inner Biceps Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0244_1.png",
+        "peak": "images/dual/ek_0244_2.png"
+      }
+    },
+    {
+      "id": "ek_0245",
+      "name_zh": "杠铃蜘蛛弯举",
+      "name_en": "Spider Curl with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0245_1.png",
+        "peak": "images/dual/ek_0245_2.png"
+      }
+    },
+    {
+      "id": "ek_0246",
+      "name_zh": "站姿外旋哑铃弯举",
+      "name_en": "Standing Inner Biceps Curl with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0246_1.png",
+        "peak": "images/dual/ek_0246_2.png"
+      }
+    },
+    {
+      "id": "ek_0247",
+      "name_zh": "单臂绳索二头弯举",
+      "name_en": "Standing One Arm Bicep Curl with Cable",
+      "body_part": "手臂",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0247_1.png",
+        "peak": "images/dual/ek_0247_2.png"
+      }
+    },
+    {
+      "id": "ek_0248",
+      "name_zh": "站姿靠斜凳单臂哑铃弯举",
+      "name_en": "Standing One Arm Curl Over Incline Bench with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0248_1.png",
+        "peak": "images/dual/ek_0248_2.png"
+      }
+    },
+    {
+      "id": "ek_0249",
+      "name_zh": "双臂哑铃牧师凳弯举",
+      "name_en": "Preacher Curl: Dumbbell (Two Arm)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0249_1.png",
+        "peak": "images/dual/ek_0249_2.png"
+      }
+    },
+    {
+      "id": "ek_0250",
+      "name_zh": "宽握站姿杠铃弯举",
+      "name_en": "Wide Grip Standing Biceps Curl with Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0250_1.png",
+        "peak": "images/dual/ek_0250_2.png"
+      }
+    },
+    {
+      "id": "ek_0251",
+      "name_zh": "佐特曼哑铃旋腕弯举",
+      "name_en": "Zottman Curl with Dumbbells",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0251_1.png",
+        "peak": "images/dual/ek_0251_2.png"
+      }
+    },
+    {
+      "id": "ek_0252",
+      "name_zh": "牧师凳佐特曼哑铃弯举",
+      "name_en": "Preacher Curl: Dumbbell (Zottman)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0252_1.png",
+        "peak": "images/dual/ek_0252_2.png"
+      }
+    },
+    {
+      "id": "ek_0253",
+      "name_zh": "固定器械坐姿二头弯举",
+      "name_en": "Biceps Curl: Machine",
+      "body_part": "手臂",
+      "equipment": "固定器械",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0253_1.png",
+        "peak": "images/dual/ek_0253_2.png"
+      }
+    },
+    {
+      "id": "ek_0254",
+      "name_zh": "单臂奥杆杠铃弯举",
+      "name_en": "One Arm Bicep Curl with Olympic Bar or Barbell",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0254_1.png",
+        "peak": "images/dual/ek_0254_2.png"
+      }
+    },
+    {
+      "id": "ek_0255",
+      "name_zh": "瑞士球坐姿哑铃弯举",
+      "name_en": "Biceps Curl: Stability Ball with Dumbbell (seated)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0255_1.png",
+        "peak": "images/dual/ek_0255_2.png"
+      }
+    },
+    {
+      "id": "ek_0256",
+      "name_zh": "哑铃深蹲接二头弯举",
+      "name_en": "Biceps Curl: Squat with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌 · 腘绳肌 · 臀大肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0256_1.png",
+        "peak": "images/dual/ek_0256_2.png"
+      }
+    },
+    {
+      "id": "ek_0257",
+      "name_zh": "反握哑铃弯举",
+      "name_en": "Biceps Curl: Dumbbell (Reverse)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0257_1.png",
+        "peak": "images/dual/ek_0257_2.png"
+      }
+    },
+    {
+      "id": "ek_0258",
+      "name_zh": "瑞士球单臂哑铃集中弯举",
+      "name_en": "One Arm Bicep Concentration on Stability Ball with Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "做好「哑铃」起始稳定姿态，核心收紧、肩胛保持中立位。",
+        "向心阶段呼气平稳发力，顶峰停顿 1 秒感受目标肌群收缩。",
+        "离心阶段控制 2 秒缓慢还原，全程保持动作轨迹规范。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0258_1.png",
+        "peak": "images/dual/ek_0258_2.png"
+      }
+    },
+    {
+      "id": "ek_0259",
+      "name_zh": "杠铃硬拉接二头弯举",
+      "name_en": "Dead Lift: Barbell (Biceps Curl)",
+      "body_part": "手臂",
+      "equipment": "杠铃",
+      "target_muscles_zh": "肱二头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "lower_back",
+        "hamstrings"
+      ],
+      "cues_zh": [
+        "以髋关节铰链为核心主导动作，全程保持背部平直不弓腰。",
+        "重心贴近身体中轴线，离心阶段感受臀部与腘绳肌充分拉长。",
+        "顶峰夹紧臀大肌完成伸髋，避免用下背部过度后仰代偿。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0259_1.png",
+        "peak": "images/dual/ek_0259_2.png"
+      }
+    },
+    {
+      "id": "ek_0260",
+      "name_zh": "瑞士球哑铃弯举接过头臂屈伸",
+      "name_en": "Biceps Curl: Stability Ball with Dumbbell (Overhead Extension)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱三头肌 · 肱二头肌",
+      "primary_muscles": [
+        "triceps",
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0260_1.png",
+        "peak": "images/dual/ek_0260_2.png"
+      }
+    },
+    {
+      "id": "ek_0261",
+      "name_zh": "弹力带快速交替弯举",
+      "name_en": "Quick Alternating Biceps Curls with Band",
+      "body_part": "手臂",
+      "equipment": "弹力带",
+      "target_muscles_zh": "肱二头肌 · 肱三头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0261_1.png",
+        "peak": "images/dual/ek_0261_2.png"
+      }
+    },
+    {
+      "id": "ek_0262",
+      "name_zh": "药球弓步摆臂弯举",
+      "name_en": "Biceps Curl: Medicine Balll (Lunge, Bowling Motion)",
+      "body_part": "手臂",
+      "equipment": "药球",
+      "target_muscles_zh": "肱二头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "triceps",
+        "hamstrings",
+        "glutes",
+        "quads"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0262_1.png",
+        "peak": "images/dual/ek_0262_2.png"
+      }
+    },
+    {
+      "id": "ek_0263",
+      "name_zh": "瑞士球抬腿哑铃弯举",
+      "name_en": "Biceps Curl: Stability Ball with Dumbbell (leg raised)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌 · 腘绳肌 · 股四头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quads",
+        "calves"
+      ],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0263_1.png",
+        "peak": "images/dual/ek_0263_2.png"
+      }
+    },
+    {
+      "id": "ek_0265",
+      "name_zh": "前弓步哑铃弯举",
+      "name_en": "Forward Lunge with Bicep Curl using Dumbbell",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌 · 腓肠肌 · 比目鱼肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings",
+        "glutes"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0265_1.png",
+        "peak": "images/dual/ek_0265_2.png"
+      }
+    },
+    {
+      "id": "ek_0266",
+      "name_zh": "单腿平衡登凳哑铃弯举",
+      "name_en": "Step Up: Dumbbell (Bicep Curl, Single Leg Balance)",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌 · 股四头肌 · 腘绳肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "quads",
+        "hamstrings",
+        "glutes",
+        "calves"
+      ],
+      "cues_zh": [
+        "双脚稳踩地面，核心深吸气憋气建立腹内压，膝盖顺脚尖方向。",
+        "屈髋屈膝控制下放深度，重心均匀落在足弓中后部。",
+        "蹬地发力站起呼气，顶峰收紧臀腿且避免膝关节完全超伸锁死。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0266_1.png",
+        "peak": "images/dual/ek_0266_2.png"
+      }
+    },
+    {
+      "id": "ek_0267",
+      "name_zh": "瑞士球药球弯举",
+      "name_en": "Medicine Ball Biceps Curl on Stability Ball",
+      "body_part": "手臂",
+      "equipment": "药球",
+      "target_muscles_zh": "肱二头肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0267_1.png",
+        "peak": "images/dual/ek_0267_2.png"
+      }
+    },
+    {
+      "id": "ek_0268",
+      "name_zh": "单腿金鸡独立哑铃弯举",
+      "name_en": "Stork Stance Bicep Curl with Dumbbells",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌 · 股四头肌 · 腘绳肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "quads",
+        "hamstrings",
+        "glutes",
+        "calves",
+        "triceps"
+      ],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0268_1.png",
+        "peak": "images/dual/ek_0268_2.png"
+      }
+    },
+    {
+      "id": "ek_0269",
+      "name_zh": "波速球V字坐姿哑铃弯举",
+      "name_en": "Biceps Curl: V-Sit on Dome with Dumbbells",
+      "body_part": "手臂",
+      "equipment": "哑铃",
+      "target_muscles_zh": "肱二头肌 · 腹直肌",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "abs"
+      ],
+      "cues_zh": [
+        "大臂贴稳躯干或支撑垫，锁定肩关节避免前后摆动借力。",
+        "呼气弯举至顶峰挤压肱二头肌 1 秒，手腕保持中立不折腕。",
+        "吸气控制 2~3 秒缓慢下放至接近伸直，全程保持张力。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0269_1.png",
+        "peak": "images/dual/ek_0269_2.png"
+      }
+    },
+    {
+      "id": "ek_0021",
+      "name_zh": "平板凳仰卧举腿",
+      "name_en": "Flat Bench Leg Raises",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0021_1.png",
+        "peak": "images/dual/ek_0021_2.png"
+      }
+    },
+    {
+      "id": "ek_0027",
+      "name_zh": "静态真空收腹",
+      "name_en": "Stationary Abdominal Draw In",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0027_1.png",
+        "peak": "images/dual/ek_0027_2.png"
+      }
+    },
+    {
+      "id": "ek_0113",
+      "name_zh": "侧桥平板支撑",
+      "name_en": "Side Plank",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹斜肌",
+      "primary_muscles": [
+        "obliques"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0113_1.png",
+        "peak": "images/dual/ek_0113_2.png"
+      }
+    },
+    {
+      "id": "ek_0116",
+      "name_zh": "俯卧凳交替打水踢腿",
+      "name_en": "Flutter Kicks",
+      "body_part": "核心",
+      "equipment": "自重/单杠",
+      "target_muscles_zh": "腘绳肌 · 股四头肌",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "quads"
+      ],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0116_1.png",
+        "peak": "images/dual/ek_0116_2.png"
+      }
+    },
+    {
+      "id": "ek_0208",
+      "name_zh": "瑞士球负重侧屈",
+      "name_en": "Weighted Ball Side Bend",
+      "body_part": "核心",
+      "equipment": "健身球",
+      "target_muscles_zh": "腹斜肌",
+      "primary_muscles": [
+        "obliques"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0208_1.png",
+        "peak": "images/dual/ek_0208_2.png"
+      }
+    },
+    {
+      "id": "ek_0284",
+      "name_zh": "仰卧空中蹬车卷腹",
+      "name_en": "Air Bike",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0284_1.png",
+        "peak": "images/dual/ek_0284_2.png"
+      }
+    },
+    {
+      "id": "ek_0285",
+      "name_zh": "站姿杠铃健腹轮前滚",
+      "name_en": "Ab Rollout with Barbell",
+      "body_part": "核心",
+      "equipment": "杠铃",
+      "target_muscles_zh": "腹直肌 · 竖脊肌 · 三角肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "lower_back",
+        "delts"
+      ],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0285_1.png",
+        "peak": "images/dual/ek_0285_2.png"
+      }
+    },
+    {
+      "id": "ek_0286",
+      "name_zh": "跪姿杠铃健腹轮前滚",
+      "name_en": "Ab Rollout on Knees with Barbell",
+      "body_part": "核心",
+      "equipment": "杠铃",
+      "target_muscles_zh": "腹直肌 · 竖脊肌 · 三角肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "lower_back",
+        "delts"
+      ],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0286_1.png",
+        "peak": "images/dual/ek_0286_2.png"
+      }
+    },
+    {
+      "id": "ek_0287",
+      "name_zh": "仰卧屈膝抬臀举腿",
+      "name_en": "Bent Knee Hip Raise",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "保持肘关节微屈固定角度，沉肩挺胸隔离目标孤立肌群。",
+        "按弧线轨迹发力举起或夹紧，顶峰停顿 1 秒强化泵感。",
+        "控制速度缓慢下放不松懈，避免利用惯性甩动负重。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0287_1.png",
+        "peak": "images/dual/ek_0287_2.png"
+      }
+    },
+    {
+      "id": "ek_0288",
+      "name_zh": "坐姿绳索卷腹",
+      "name_en": "Seated Ab Crunch with Cable",
+      "body_part": "核心",
+      "equipment": "龙门架/绳索",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0288_1.png",
+        "peak": "images/dual/ek_0288_2.png"
+      }
+    },
+    {
+      "id": "ek_0289",
+      "name_zh": "仰卧对侧交叉卷腹",
+      "name_en": "Cross Body Crunch",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0289_1.png",
+        "peak": "images/dual/ek_0289_2.png"
+      }
+    },
+    {
+      "id": "ek_0290",
+      "name_zh": "瑞士球搭腿仰卧卷腹",
+      "name_en": "Crunches with Legs on Stability Ball",
+      "body_part": "核心",
+      "equipment": "健身球",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0290_1.png",
+        "peak": "images/dual/ek_0290_2.png"
+      }
+    },
+    {
+      "id": "ek_0291",
+      "name_zh": "仰卧标准卷腹",
+      "name_en": "Crunches",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0291_1.png",
+        "peak": "images/dual/ek_0291_2.png"
+      }
+    },
+    {
+      "id": "ek_0292",
+      "name_zh": "下斜板仰卧卷腹",
+      "name_en": "Decline Crunch",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0292_1.png",
+        "peak": "images/dual/ek_0292_2.png"
+      }
+    },
+    {
+      "id": "ek_0293",
+      "name_zh": "下斜板侧腹转体卷腹",
+      "name_en": "Decline Oblique Crunch",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0293_1.png",
+        "peak": "images/dual/ek_0293_2.png"
+      }
+    },
+    {
+      "id": "ek_0294",
+      "name_zh": "站姿哑铃体侧屈",
+      "name_en": "Side Bend with Dumbbell",
+      "body_part": "核心",
+      "equipment": "哑铃",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": false,
+      "images": {
+        "start": "images/dual/ek_0294_1.png",
+        "peak": "images/dual/ek_0294_2.png"
+      }
+    },
+    {
+      "id": "ek_0295",
+      "name_zh": "瑞士球仰卧卷腹",
+      "name_en": "Stability Ball Abdominal Crunch",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "动作前先微卷骨盆并压实核心，避免下背部悬空代偿。",
+        "呼气发力收缩腹部肌群，以躯干屈曲或稳定对抗为主导。",
+        "吸气缓慢还原保持持续张力，全程放慢节奏注重肌肉控制。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0295_1.png",
+        "peak": "images/dual/ek_0295_2.png"
+      }
+    },
+    {
+      "id": "ek_0296",
+      "name_zh": "瑞士球俯撑屈膝收腹",
+      "name_en": "Exercise Ball Pull In",
+      "body_part": "核心",
+      "equipment": "自重",
+      "target_muscles_zh": "腹直肌",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [],
+      "cues_zh": [
+        "发力前先做肩胛骨下沉与后缩，启动背部而非手臂代偿。",
+        "拉至顶峰停顿 1 秒挤压目标背肌，手肘贴近目标轨迹。",
+        "缓慢还原至充分伸展位，全程保持核心紧绷不甩身。"
+      ],
+      "is_bodyweight": true,
+      "images": {
+        "start": "images/dual/ek_0296_1.png",
+        "peak": "images/dual/ek_0296_2.png"
+      }
+    }
+  ],
+  "homepage": "https://github.com/ABaiMate/open-exercise-muscles"
+}

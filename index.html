@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>open-exercise-muscles · 288 开源红肌高亮健身动作图库</title>
+  <style>
+    :root { --bg: #f5f7fa; --card: #ffffff; --text: #1c2026; --muted: #6b7280; --accent: #eb3530; --border: #e5e7eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 16px 20px; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    h1 { margin: 0 0 4px; font-size: 20px; }
+    .sub { font-size: 12.5px; color: var(--muted); margin: 0 0 12px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input[type="search"] { flex: 1; min-width: 220px; padding: 9px 14px; border: 1px solid var(--border); border-radius: 10px; font-size: 14px; outline: none; }
+    input[type="search"]:focus { border-color: var(--accent); }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill { border: 1px solid var(--border); background: #fff; color: var(--text); padding: 6px 12px; border-radius: 99px; font-size: 12.5px; cursor: pointer; }
+    .pill.active { background: var(--text); color: #fff; border-color: var(--text); }
+    .pose-btn { border: 1px solid var(--accent); background: #fff5f5; color: var(--accent); padding: 6px 12px; border-radius: 99px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+    main { max-width: 1180px; margin: 18px auto 48px; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 12px; display: flex; flex-direction: column; gap: 8px; transition: transform .15s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+    .card img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 10px; background: #fff; }
+    .meta { display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--muted); }
+    .tag { background: #f3f4f6; padding: 2px 7px; border-radius: 6px; font-weight: 600; color: #374151; }
+    .title { font-size: 14px; font-weight: 700; line-height: 1.3; }
+    .en { font-size: 11.5px; color: var(--muted); }
+    .muscles { font-size: 11.5px; color: #b91c1c; }
+    footer { text-align: center; font-size: 12px; color: var(--muted); padding: 24px 16px 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>open-exercise-muscles · 开源红肌高亮健身动作图库 (288 动作 · 576 双姿态)</h1>
+      <p class="sub">※ 所有动作图示与红肌标注仅供参考，请以标准姿态规范训练 · 图像基于 Everkinetic (CC BY-SA 4.0) 二次着色</p>
+      <div class="controls">
+        <input id="q" type="search" placeholder="搜索中文/英文动作名、器械或目标肌群..." />
+        <div class="pills" id="parts"></div>
+        <button id="poseToggle" class="pose-btn">当前：起始位（点击切换发力位）</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="grid" id="grid"></div>
+  </main>
+  <footer>
+    Derivative artwork based on <a href="https://github.com/everkinetic/data" target="_blank">Everkinetic</a> under CC BY-SA 4.0 · 动作仅供参考
+  </footer>
+  <script>
+    let all = [], activePart = "全部", pose = "start";
+    const partsOrder = ["全部", "胸部", "背部", "腿部", "肩部", "手臂", "核心"];
+    const grid = document.getElementById("grid");
+    const qInput = document.getElementById("q");
+    const partsEl = document.getElementById("parts");
+    const poseBtn = document.getElementById("poseToggle");
+
+    function renderParts() {
+      partsEl.innerHTML = partsOrder.map(p =>
+        `<button class="pill ${p === activePart ? "active" : ""}" data-part="${p}">${p}</button>`
+      ).join("");
+      partsEl.querySelectorAll("button").forEach(btn => {
+        btn.onclick = () => { activePart = btn.dataset.part; renderParts(); renderGrid(); };
+      });
+    }
+
+    function renderGrid() {
+      const q = qInput.value.trim().toLowerCase();
+      const list = all.filter(x => {
+        if (activePart !== "全部" && x.body_part !== activePart) return false;
+        if (!q) return true;
+        return (x.name_zh + " " + x.name_en + " " + x.equipment + " " + x.target_muscles_zh).toLowerCase().includes(q);
+      });
+      grid.innerHTML = list.map(x => `
+        <div class="card">
+          <img loading="lazy" src="${x.images[pose]}" alt="${x.name_zh}" />
+          <div class="meta"><span class="tag">${x.body_part} · ${x.equipment}</span><span>${x.id}</span></div>
+          <div class="title">${x.name_zh}</div>
+          <div class="en">${x.name_en}</div>
+          <div class="muscles">${x.target_muscles_zh}</div>
+        </div>
+      `).join("");
+    }
+
+    poseBtn.onclick = () => {
+      pose = pose === "start" ? "peak" : "start";
+      poseBtn.textContent = pose === "start" ? "当前：起始位（点击切换发力位）" : "当前：发力位（点击切换起始位）";
+      renderGrid();
+    };
+    qInput.oninput = renderGrid;
+
+    fetch("exercises.json").then(r => r.json()).then(d => {
+      all = d.exercises || [];
+      renderParts();
+      renderGrid();
+    });
+  </script>
+</body>
+</html>
